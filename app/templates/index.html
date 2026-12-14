@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12"><meta name="description" content="Organize documentos pelo conteúdo, com privacidade e controle local.">
+  <title>ARA 423 — Organizador inteligente</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#"><img src="/static/ara-423-logo.png" alt="ARA 423"><span class="brand-tag">DOCUMENT INTELLIGENCE</span></a>
+    <div class="nav-label">ESPAÇO DE TRABALHO</div>
+    <a class="nav-item active" href="#workspace"><span class="nav-icon">▦</span> Organizar arquivos</a>
+    <a class="nav-item" href="#how-it-works"><span class="nav-icon">◷</span> Como funciona</a>
+    <div class="sidebar-bottom"><div class="privacy"><span class="privacy-dot"></span><div><strong>Processamento local</strong><small>Seus documentos ficam no seu computador.</small></div></div><div class="version">ARA 423 <span>v1.0.0</span></div></div>
+  </aside>
+  <main id="workspace">
+    <header class="topbar"><div class="crumb">Workspace <span>/</span> Organizador</div><div class="top-right"><span class="local-badge"><i></i> 100% privado</span><div class="avatar">A</div></div></header>
+    <section class="intro"><div><div class="eyebrow"><span class="spark">✳</span> ORGANIZAÇÃO COM CONTEXTO</div><h1>Deixe seus arquivos<br><em>encontrarem seu lugar.</em></h1><p>Leia o conteúdo, descubra os temas e organize sua pasta com sugestões que você pode revisar antes.</p></div><div class="intro-art"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="folder-illustration"><div class="folder-tab"></div><div class="folder-front"><span>✦</span><i></i><i></i><i></i></div></div><span class="float-chip">PDF · TXT · MD</span></div></section>
+    <section class="work-card">
+      <div class="step-head"><div class="step-num">01</div><div><h2>Escolha uma pasta</h2><p>Os arquivos compatíveis dentro dela serão analisados.</p></div><div class="supported">PDF <b>·</b> TXT <b>·</b> MD <b>·</b> CSV <b>·</b> HTML <b>·</b> JSON</div></div>
+      <div class="folder-input-row"><label for="folderPath">CAMINHO DA PASTA</label><div class="input-line"><span class="path-icon">⌕</span><input id="folderPath" placeholder="Ex.: C:\\Users\\voce\\Documents ou /home/voce/Documentos" autocomplete="off"><button class="primary" id="scanBtn"><span>✳</span> Analisar pasta</button></div><div class="hint">A análise é feita no seu computador. Nada é enviado para servidores externos.</div></div>
+      <div class="loading" id="loading"><span class="loader"></span> Analisando seus documentos…</div>
+      <div class="error" id="error"></div>
+    </section>
+    <section class="results hidden" id="results">
+      <div class="results-top"><div><div class="eyebrow">02 <span>·</span> REVISÃO DAS SUGESTÕES</div><h2>Encontramos <strong id="count">0</strong> documentos</h2><p>Revise nomes e temas. Você decide o que será aplicado.</p></div><button class="outline" id="selectAll">Selecionar todos</button></div>
+      <div class="summary-row" id="summary"></div>
+      <div class="table-wrap"><table><thead><tr><th class="check-col"></th><th>ARQUIVO ORIGINAL</th><th>NOVO NOME SUGERIDO</th><th>PASTA TEMÁTICA</th></tr></thead><tbody id="fileRows"></tbody></table></div>
+      <div class="apply-bar"><div class="selected-count"><span class="check-mark">✓</span><span><strong id="selectedCount">0</strong> selecionados</span><small>Você pode editar as sugestões antes de organizar.</small></div><button class="apply-btn" id="applyBtn">Organizar selecionados <span>→</span></button></div>
+    </section>
+    <section class="how" id="how-it-works"><div class="eyebrow">SIMPLES E TRANSPARENTE</div><h2>Você no controle, em cada etapa.</h2><div class="how-grid"><article><div class="how-num">01</div><h3>Escolha a pasta</h3><p>Indique onde estão seus documentos. O ARA 423 só acessa essa pasta.</p></article><article><div class="how-num">02</div><h3>Revise as sugestões</h3><p>Veja o tema, o nome proposto e um trecho para entender cada classificação.</p></article><article><div class="how-num">03</div><h3>Organize quando quiser</h3><p>Confirme a seleção. Os arquivos são movidos para pastas temáticas na pasta escolhida.</p></article></div></section>
+    <footer><span>ARA 423 <b>·</b> Feito para organizar com clareza.</span><span>Seus arquivos permanecem locais <i>●</i></span></footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/static/js/app.js"></script>
+</body></html>
